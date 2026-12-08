@@ -145,8 +145,8 @@ This project is open source and available for learning purposes.
 
 ## 👩‍💻 Author
 
-**Sakshi_Kumari**
-**Prem Kumar Gupta**
+- **Sakshi_Kumari**
+- **Prem Kumar Gupta**
 
 
 [GitHub](https://github.com/sakshikumari01)
